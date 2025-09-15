@@ -1,0 +1,430 @@
+body{
+background: #202696;
+background: linear-gradient(90deg, rgba(32, 38, 150, 1) 0%, rgba(18, 132, 183, 1) 48%, rgba(0, 255, 225, 1) 100%)
+ 
+}
+
+/* header del index */
+
+header {
+  background-color: #292975;
+  color: rgb(18, 141, 223);
+  padding: 20px;
+  text-align: center;
+  height: 60px;
+  background-image: url(estilosjee/azulxd.png);
+  background-size: cover;      
+  background-position: center;  
+  background-repeat: no-repeat; 
+  height: 100px;                
+  display: flex;                 
+  align-items: center;          
+  justify-content: space-between;
+  padding: 20px;
+}
+
+
+/* navs del index */
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  padding: 60;
+  background-color: #1c1c5c;
+  margin: 0;
+}
+
+nav ul li {
+  margin: 10px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #2196e4;
+  font-weight: bold;
+}
+
+/* container del index */
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 20px;
+  
+  background-image: url("estilosjee/fondo.jpg"); 
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+   
+}
+
+/* caja del index (donde estan las fotos) */
+.caja {
+  background-color: rgba(49, 68, 241, 0.92);
+  border: 15px solid #3235e6;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+.caja img {
+  width: 200px;
+  border-radius: 10px;
+}
+
+
+
+th, td {
+  border: 1px solid black;
+  padding: 10px;
+  text-align: left;
+}
+
+
+p {
+ 
+  text-align: center;
+  color: rgb(0, 0, 0);
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  text-align: justify;
+  font-size: 17px;
+}
+
+h2{
+   background: #124ef3;
+background: linear-gradient(0deg, rgb(26, 58, 161) 0%, rgb(8, 94, 255) 100%);
+     font-family: Verdana, Geneva, Tahoma, sans-serif;
+     text-align: center;
+     color: rgb(0, 0, 0) !important; 
+}
+
+h1{
+   background: #124ef3;
+background: linear-gradient(0deg, rgb(26, 58, 161) 0%, rgb(8, 94, 255) 100%);
+     font-family: Verdana, Geneva, Tahoma, sans-serif;
+     text-align: center;
+     color: rgb(0, 0, 0) !important; 
+}
+
+
+
+
+/* de aaca para abajo esta lo de mytunes */
+
+
+
+header h1 {
+    margin: 0;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #0097a7;
+}
+
+ul, ol {
+    padding-left: 20px;
+}
+
+
+/*  fotos de mytunes */
+
+.galeria {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.galeria img {
+    width: 100%;
+    max-width: 280px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+footer {
+    background-color: #00bcd4;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+
+
+
+/* aca el carrusel de fotos de la pag seArt.ai */
+
+
+.carrusel-centro {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px; 
+}
+
+.carousel {
+  max-width: 400px; 
+  width: 100%;
+}
+
+/* y la tabla de tmb la pag seArt.ia */
+
+.tabla1 {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #4decec;
+  color: #0400ff;
+  margin-top: 40px;
+}
+
+.tabla1,
+.tabla1 {
+  border: 1px solid #0874da;
+  padding: 12px;
+  text-align: left;
+}
+
+.tabla1 {
+  background-color: #0e6eec;
+  color: #ffffff;
+}
+
+.tabla1 tbody tr:hover {
+  background-color: #46cef0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #e6f7ff;
+  color: #000000;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #00bcd4;
+  color: #fff;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+header h1 {
+  font-size: 24px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  background-color: #469afa;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.btn {
+  background-color: #2151f0;
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #1100ff;
+}
+
+.section {
+  padding: 40px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.section h2 {
+  color: #000ed4;
+  margin-bottom: 20px;
+}
+
+.section ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.section li {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background-color: #3ea3f5;
+  padding: 20px;
+  border-radius: 10px;
+  flex: 1;
+  min-width: 250px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+  margin-bottom: 10px;
+  color: #1335f5;
+}
+
+footer {
+  background-color: #1b33bb;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
